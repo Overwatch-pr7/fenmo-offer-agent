@@ -1,0 +1,12 @@
+streamlit
+openai
+langchain
+langchain-community
+langchain-openai
+langchain-chroma
+chromadb
+faiss-cpu
+pandas
+python-dotenv
+reportlab
+pdfplumber

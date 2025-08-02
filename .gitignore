@@ -1,0 +1,14 @@
+# Ignore virtual environments
+venv/
+
+# Python files
+__pycache__/
+*.pyc
+
+# Environment variables
+.env
+
+# FAISS or Chroma index folders (optional)
+.chromadb/
+.faiss/
+
